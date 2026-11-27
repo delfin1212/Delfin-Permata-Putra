@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delfin Permata Putra | Mobile, Web &amp; UI/UX</title>
+  <meta name="description" content="Portfolio of Delfin Permata Putra, Informatics Engineering student building Android apps, websites, and UI/UX designs. Open to Software Engineering internships.">
+  <meta property="og:title" content="Delfin Permata Putra | Mobile, Web & UI/UX">
+  <meta property="og:description" content="Android apps, websites, and platform design. Open to Software Engineering internships.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="intro-overlay" id="introOverlay" aria-hidden="true">
+  <div class="intro-word">Hello, I am Delfin</div>
+</div>
+<div class="progress" id="progress"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">DPP</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#background">Background</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch theme">
+    <span class="sun-i"></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="frame" id="frame">
+        <span class="h tl"></span><span class="h tr"></span><span class="h bl"></span><span class="h br"></span>
+        <span class="size">Delfin Permata Putra</span>
+        <h1>Delfin<br>Permata<br>Putra</h1>
+        <span class="cursor"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 2l5 14 2.2-5.8L15 8z" fill="currentColor"/></svg><b>you</b></span>
+      </div>
+
+      <p class="lead">I build Android apps and websites, and I design the systems behind them.</p>
+      <p class="roles">Currently: <span id="role">Android developer</span><i class="caret"></i></p>
+
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+      </div>
+    </div>
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen" id="phone-screen"></div>
+      </div>
+      <div class="dots" id="phone-dots" role="tablist" aria-label="Preview projects"></div>
+      <p class="phone-label" id="phone-label"></p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="Quick facts">
+    <div><b data-count="3">0</b><span>projects shipped or designed</span></div>
+    <div><b data-count="10">0</b><span>programming languages</span></div>
+    <div><b data-count="2">0</b><span>platforms: Android and web</span></div>
+    <div><b data-count="8">0</b><span>years in customer-facing work</span></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <p class="sub">Three projects covering a mobile app, a public website, and a full platform design.</p>
+    <div class="project-controls" aria-label="Project navigation">
+      <button class="scroll-btn" id="scroll-left" type="button" aria-label="Scroll left">‹</button>
+      <button class="scroll-btn" id="scroll-right" type="button" aria-label="Scroll right">›</button>
+    </div>
+    <div class="grid" id="project-grid"></div>
+  </section>
+
+  <!-- BACKGROUND -->
+  <section id="background" class="section">
+    <h2>Background</h2>
+    <div class="two">
+      <div>
+        <h3>Education</h3>
+        <ol class="timeline">
+          <li>
+            <time>2024 – present</time>
+            <b>Bachelor of Informatics Engineering</b>
+            <span>Institut Bisnis dan Informatika Kwik Kian Gie</span>
+          </li>
+          <li>
+            <time>2021 – 2024</time>
+            <b>Senior High School</b>
+            <span>SMAS 1 Kartini Jakarta</span>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ol class="timeline">
+          <li>
+            <time>2024</time>
+            <b>Independent Business Owner</b>
+            <span>Founded and ran every part of a sales business one month before starting university, then closed it to focus on my studies.</span>
+          </li>
+          <li>
+            <time>2018 – present</time>
+            <b>Sales Assistant, family business</b>
+            <span>Every weekend: customer service, sales transactions, and keeping inventory in stock, alongside my university schedule.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-box"><h3>Mobile</h3><ul class="chips"><li>Java</li><li>Kotlin</li><li>Dart</li><li>Android SDK</li><li>Flutter</li></ul></div>
+      <div class="skill-box"><h3>Web</h3><ul class="chips"><li>HTML</li><li>JavaScript</li><li>PHP</li></ul></div>
+      <div class="skill-box"><h3>Data &amp; backend</h3><ul class="chips"><li>SQL</li><li>MySQL</li><li>phpMyAdmin</li><li>XAMPP</li><li>Supabase</li></ul></div>
+      <div class="skill-box"><h3>Design &amp; planning</h3><ul class="chips"><li>Figma</li><li>UI/UX wireframes</li><li>PRD</li><li>UML diagrams</li><li>ERD</li></ul></div>
+      <div class="skill-box"><h3>Also written in</h3><ul class="chips"><li>Python</li><li>C#</li><li>Visual Basic (.NET)</li></ul></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2>Let's build something together</h2>
+    <p>I'm looking for a Software Engineering internship where I can work on real projects. Email is the quickest way to reach me.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:putradelfin22@gmail.com">putradelfin22@gmail.com</a>
+      <button class="btn" id="copy" type="button">Copy email</button>
+      <a class="btn" href="https://linkedin.com/in/delfin-permata-putra-92b109342" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="small">Based in Jakarta, Indonesia</p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Delfin Permata Putra</footer>
+<script src="script.js"></script>
+</body>
+</html>
